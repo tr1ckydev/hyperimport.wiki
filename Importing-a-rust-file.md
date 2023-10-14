@@ -1,4 +1,4 @@
-# Importing a rust file
+Let's see a step by step guide on how you can import a rust file. The same guide can be followed to load a zig file too.
 
 1. Create a new project with `bun init`.
 
