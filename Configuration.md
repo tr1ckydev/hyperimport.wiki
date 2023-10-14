@@ -27,7 +27,7 @@ Currently the following loaders are available built-in with more to be added lat
 
 ## custom: `[]string`
 
-Paths to custom loaders for other languages or even scripts which export a default class containing a `toPlugin()` which returns a *BunPlugin* instance that will be consumed by hyperimport to register it allowing you to register every kind of plugin.
+Paths to custom loaders for other languages or even scripts which export a default class containing a `toPlugin()` which returns a *[BunPlugin](https://bun.sh/docs/runtime/plugins#reference)* object that will be consumed by hyperimport to register it allowing you to register every kind of plugin.
 
 > **Warning**
 >
