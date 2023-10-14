@@ -8,7 +8,7 @@ Let's write a simple program in typescript to take input from the user and greet
    cp /lib64/libc.so.6 libc.so
    ```
 
-   > We're renaming it because importing files ending with a number in the extension doesn't work yet. [[See here](https://github.com/oven-sh/bun/issues/4609)](https://github.com/oven-sh/bun/issues/4609).
+   > We're renaming it because importing files ending with a number in the extension doesn't work yet. [See here](https://github.com/oven-sh/bun/issues/4609).
 
 3. Inside index.ts, import these functions.
 
@@ -19,7 +19,7 @@ Let's write a simple program in typescript to take input from the user and greet
 
    You'll see the typescript error `Cannot find module` when importing from libc.so, don't worry, it gets fixed in the next steps.
 
-4. Let's define a function to convert a JS string to a C string. [[Learn more.](https://bun.sh/docs/api/ffi#strings)](https://bun.sh/docs/api/ffi#strings)
+4. Let's define a function to convert a JS string to a C string. [Learn why](https://bun.sh/docs/api/ffi#strings).
 
    ```ts
    export function cstr(value: string) {
