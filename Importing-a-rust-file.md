@@ -81,7 +81,7 @@ Let's see a step by step guide on how you can import a rust file. The same guide
 
 15. For the final step, run `bun .` again to rerun the script.
 
-16. `10` is successfully logged into the console as it should.
+16. `15` is successfully logged into the console as it should.
 
 17. To check auto reloading, go back to math.rs.
 
