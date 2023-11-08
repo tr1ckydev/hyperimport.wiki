@@ -40,3 +40,5 @@ In this guide, we will import the `yaml` package from the hyperimport registry.
 8. For the first run, hyperimport will automatically fetch and install the package hence it might take some time and when done, it will display the contents successfully.
 
 9. Now next time when `bun .` is ran, hyperimport will used the cached package and instantly print the contents of data.yml.
+
+To reinstall packages, simply run `bunx hyperimport i`.
